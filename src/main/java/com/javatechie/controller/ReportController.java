@@ -24,7 +24,7 @@ public class ReportController {
     @PostMapping("/{region}")
     public ResponseEntity<String> generateReport(@PathVariable String region) {
         reportService.generateReportForRegion(region);
-        return ResponseEntity.ok( "✅ report started for region: " + region);
+        return ResponseEntity.ok( "✅ 1 report started for region: " + region);
     }
 
     @PostMapping("/platform/{region}")
